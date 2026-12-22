@@ -1,0 +1,5 @@
+dlt[postgres]
+dbt-postgres
+pytest
+ruff
+python-dotenv
